@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Layout helpers */
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Simple container for dashboard */
+.main-container {
+  @apply min-h-screen flex;
+}
+
+.sidebar {
+  @apply w-64 bg-white border-r border-slate-200;
+}
+
+.content {
+  @apply flex-1 p-6;
+}
